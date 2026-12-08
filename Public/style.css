@@ -1,0 +1,183 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #090b20, #171331, #291a40);
+    font-family: Arial, sans-serif;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.app {
+    width: 100%;
+    max-width: 400px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.header h1 {
+    font-size: 29px;
+    letter-spacing: 0.5px;
+}
+
+.header h1 span {
+    color: #c09cff;
+}
+
+.header p {
+    color: #aaa2c4;
+    font-size: 13px;
+    margin-top: 9px;
+}
+
+.calculator,
+.history {
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(196,165,255,0.2);
+    border-radius: 22px;
+    padding: 20px;
+    box-shadow: 0 15px 45px rgba(0,0,0,0.3);
+}
+
+.display {
+    background: #0b0d20;
+    border-radius: 15px;
+    padding: 20px 15px;
+    text-align: right;
+    margin-bottom: 18px;
+    overflow: hidden;
+}
+
+#previous {
+    color: #a99abb;
+    font-size: 13px;
+    min-height: 20px;
+}
+
+#display {
+    color: white;
+    font-size: 36px;
+    margin-top: 10px;
+    min-height: 43px;
+    overflow-x: auto;
+    white-space: nowrap;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 11px;
+}
+
+button {
+    border: none;
+    border-radius: 13px;
+    padding: 17px 5px;
+    background: #282641;
+    color: white;
+    font-size: 19px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #494066;
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+button:focus-visible {
+    outline: 2px solid #c09cff;
+    outline-offset: 3px;
+}
+
+.utility {
+    background: #42315e;
+    color: #ddcaff;
+}
+
+.operator {
+    background: #5b3d84;
+}
+
+.equal {
+    background: linear-gradient(135deg, #a47ae8, #6943ac);
+    font-weight: bold;
+}
+
+.history {
+    margin-top: 18px;
+}
+
+.history-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.history h2 {
+    font-size: 17px;
+}
+
+#clearHistory {
+    background: #42315e;
+    padding: 8px 12px;
+    font-size: 12px;
+}
+
+#historyList {
+    list-style: none;
+    max-height: 170px;
+    overflow-y: auto;
+}
+
+#historyList li {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 11px 2px;
+    border-bottom: 1px solid #ffffff18;
+    color: #d0c4e2;
+    font-size: 13px;
+}
+
+#historyList strong {
+    color: #c5a6ff;
+}
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+    color: #aaa0bd;
+    font-size: 12px;
+}
+
+@media (max-width: 420px) {
+    .calculator,
+    .history {
+        padding: 14px;
+    }
+
+    button {
+        padding: 15px 4px;
+    }
+
+    .header h1 {
+        font-size: 25px;
+    }
+}

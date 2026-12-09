@@ -18,14 +18,11 @@ Modern Calculator V2 is a web-based calculator designed to perform basic mathema
 - JavaScript
 - Node.js
 
-### 🎯 Objective
-To build a functional calculator while gaining practical experience in web development, programming logic, and user interface design.
+## 🌐 Live Demo
 
-### 📚 Learning Outcomes
-- Understanding JavaScript logic
-- Building interactive web applications
-- Improving frontend development skills
-- Using GitHub for project management
+🚀 **Try the Modern Calculator here:**
+
+[**Open Modern Calculator →**](https://humairaafsheen.github.io/Modern-calc-V2/)
 
 ---
 

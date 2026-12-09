@@ -1,4 +1,4 @@
-# 🧮 Modern Calculator V2
+# 🧮 Modern Calculator 
 
 ### ✨ A Simple & Interactive Web Calculator
 

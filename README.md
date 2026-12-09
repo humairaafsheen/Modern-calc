@@ -23,7 +23,6 @@ Modern Calculator V2 is a web-based calculator designed to perform basic mathema
 🚀 **Try the Modern Calculator here:**
 
 [**Open Modern Calculator →**](https://humairaafsheen.github.io/Modern-calc-V2/)
-
 ---
 
 💜 **Built with code, logic, and creativity!**
